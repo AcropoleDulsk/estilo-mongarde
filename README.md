@@ -8,6 +8,7 @@ Skill para o Claude Code que aplica em qualquer sistema o visual do [ZapFlow OS]
 |---|---|
 | ![Financeiro claro](previews/financeiro.png) | ![Financeiro escuro](previews/financeiro-escuro.png) |
 | ![Clientes](previews/clientes.png) | ![Formulário](previews/lancamento.png) |
+| ![Componentes](previews/componentes.png) | ![Componentes escuro](previews/componentes-escuro.png) |
 
 ## Instalar
 
@@ -27,13 +28,19 @@ No Claude Code, dentro do seu projeto:
 /estilo-mongarde aplica no meu sistema, mostra o plano antes
 ```
 
-Sem Claude Code: copie `mongarde.css` e `mongarde-vidro.css` de `skill/estilo-mongarde/assets/`, nessa ordem.
+Sem Claude Code: copie `styles.css` e `kit.css` de `skill/estilo-mongarde/assets/original/`, nessa ordem.
 
 ## O que vem
 
-- `skill/estilo-mongarde/`: a skill, com CSS, componentes React e telas originais de referência.
-- `exemplos/`: `financeiro.html`, `clientes.html` e `lancamento.html`. Abra no navegador; o botão **Tema** alterna claro e escuro. Os dados são fictícios e a fonte vem do Google Fonts.
-- `previews/`: imagens dos exemplos.
+- `skill/estilo-mongarde/assets/original/`: o CSS completo do sistema (claro e escuro).
+- `assets/icones/`: 233 ícones em SVG, `sprite.svg` e `galeria.html` (Lucide, licença ISC).
+- `assets/componentes/`: componentes React (indicadores, gráficos, medidores, busca, animações).
+- `assets/codigo-telas/`: o código das telas originais, como referência.
+- `assets/telas/`: imagens das telas originais.
+- `references/`: padrões de composição, mapa de ícones e índice de classes.
+- `exemplos/`: financeiro, clientes, formulário e componentes. Abra no navegador; o botão **Tema** alterna claro e escuro. Os dados são fictícios e a fonte vem do Google Fonts.
+
+O logo e o mascote do ZapFlow não fazem parte do pacote.
 
 ## Créditos e uso
 

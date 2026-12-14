@@ -24,13 +24,13 @@ npm i @fontsource-variable/plus-jakarta-sans @fontsource/ibm-plex-mono lucide-re
 ```ts
 import '@fontsource-variable/plus-jakarta-sans';
 import '@fontsource/ibm-plex-mono/400.css';
-import './mongarde.css';        // tokens, menu, botões, cartões (.k-*)
-import './mongarde-vidro.css';  // painel de vidro e medidores (.ci-*), depois do anterior
+import './styles.css';  // sistema inteiro: tokens, casca, telas
+import './kit.css';     // depois: indicadores, painéis, vidro, ajustes finais
 ```
 
-Copie os dois CSS de `assets/` e **mantenha `LICENSE-ZapFlow.txt` e o comentário de crédito** no projeto (é a condição da MIT). Tema escuro: `data-theme="dark"` no `<html>`.
+Copie os dois de `assets/original/`, **mantendo o comentário de crédito e o `LICENSE-ZapFlow.txt`** (condição da MIT). São grandes de propósito: traga o sistema completo e só enxugue se o usuário pedir. Tema escuro: `data-theme="dark"` no `<html>`.
 
-Em projeto Tailwind, leve os tokens (`:root` e `[data-theme='dark']`) para o tema com os mesmos valores, e resolva conflitos com o preflight importando estes CSS depois dele.
+Em projeto Tailwind, importe estes CSS depois do preflight e leve os tokens (`:root` e `[data-theme='dark']`) para o tema.
 
 ## O que faz parecer o original
 
@@ -44,21 +44,19 @@ Em projeto Tailwind, leve os tokens (`:root` e `[data-theme='dark']`) para o tem
 - **Menu lateral solto** da borda, arredondado; item ativo é bloco escuro inteiro, contadores à direita.
 - **Respiro:** grade de 8px, vãos de 12 a 16px, uma coluna central (até ~1280px).
 
-## Peças
+## Onde procurar
 
-| Precisa de | Use |
+| Preciso de | Abra |
 |---|---|
-| Casca | `.app-shell` > `.sidebar` + `.main-area` |
-| Menu | `.nav-list` > `.nav-item(.active)` > `.nav-item-left`, `.nav-count` |
-| Botões | `.btn`, `.btn-acao`, `.btn-quieto`, `.btn-perigo` |
-| Indicadores | `.k-kpis` > `.k-kpi` (`.k-kpi-topo`, `.k-ico.tom-*`, `.k-kpi-rot`, `.k-kpi-valor`, `.k-kpi-sub`, `.is-destaque`) |
-| Painel | `.k-painel` > `.k-painel-cab` > `.k-painel-tit` (h3, p) |
-| Estado | `.k-pil.tom-ok|alerta|erro|info` |
-| Cartões de vidro | dentro de `.ci`: `.ci-cartoes` > `article.ci-cartao` > `header` (`.ci-redondo`, h3, `.ci-seta`), `p.ci-numero` |
+| Como montar tela, janela, abas, conversa | `references/padroes.md` |
+| Ícone certo e tamanhos | `references/icones.md` (arquivos em `assets/icones/`) |
+| Achar uma classe | `references/classes.md`, depois `grep` em `assets/original/` |
+| Componentes React prontos | `assets/componentes/` (`Kit.tsx`, `Medidores.tsx`, `BuscaCliente.tsx`, animações) |
+| Como o original montou uma tela | `assets/codigo-telas/` (referência: depende dos dados dele, copie a marcação) |
 
-`assets/exemplo.html` mostra tudo montado. Em React, `assets/componentes/Kit.tsx` (KPI, painel, gráficos, avatar, pílula, vazio) e `Medidores.tsx` (meio círculo, colunas, pílula, relógio) vêm prontos; ajuste o import de `fotos` (`../../lib/fotos` para `./fotos`).
+Os componentes perderam as pastas originais: ajuste imports como `../../lib/fotos` para `./fotos`.
 
-Falta alguma classe? Procure em `references/original-base.css` e `original-kit.css` (grandes: use grep, não leia inteiros).
+**Ícones são parte do estilo.** Use os do Lucide em menu, botões, abas, indicadores e cabeçalhos de painel. Nunca emoji nem caractere no lugar de ícone. Sem React, cole o SVG de `assets/icones/svg/`.
 
 ## Antes de entregar
 

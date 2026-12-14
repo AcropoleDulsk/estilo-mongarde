@@ -1,3 +1,4 @@
+/* Estilo de Matheus Mongarde (ZapFlow OS, MIT). https://github.com/matheusmongarde/zapflow */
 // Medidores do painel (Início da Central e Minha mesa): meio círculo, colunas, pílula e relógio.
 // O coral (--ci-acento) é o único acento e só marca progresso, o agora e o pico.
 

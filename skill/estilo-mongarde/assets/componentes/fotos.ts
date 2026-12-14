@@ -1,3 +1,4 @@
+/* Estilo de Matheus Mongarde (ZapFlow OS, MIT). https://github.com/matheusmongarde/zapflow */
 // Fotos da equipe (do "Meu perfil"), carregadas uma vez e usadas por todo Avatar.
 // O Avatar procura pelo id (quando tem) ou pelo nome; sem foto, fica com as iniciais.
 import { useSyncExternalStore } from 'react';

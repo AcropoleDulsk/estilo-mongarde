@@ -1,3 +1,4 @@
+/* Estilo de Matheus Mongarde (ZapFlow OS, MIT). https://github.com/matheusmongarde/zapflow */
 // Kit visual do ZapFlow: indicador, painel, gráficos (barras, área, rosca), barra empilhada,
 // avatar e pílula. Um só jeito de mostrar número em todas as telas.
 import React, { useId, useMemo, useState } from 'react';
