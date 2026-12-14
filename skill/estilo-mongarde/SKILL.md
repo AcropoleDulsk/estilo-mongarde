@@ -8,6 +8,16 @@ description: Aplica o estilo visual de Matheus Mongarde (o do ZapFlow OS) em qua
 > Estilo criado por **Matheus Mongarde** no [ZapFlow OS](https://github.com/matheusmongarde/zapflow) (licença MIT).
 > Esta skill só empacota o trabalho dele. O crédito do visual é dele.
 
+## Atualização
+
+Se `~/.estilo-mongarde` existir, rode `bash ~/.estilo-mongarde/install.sh --check` (Windows: `install.ps1 -Check`) antes de começar. Havendo versão nova, avise o usuário em uma linha e só atualize se ele pedir.
+
+## Versões
+
+Padrão é o original. Se o usuário pedir outra cara, ofereça: `energia` (fundo quente e coral, números condensados, para academia, loja, operação), `oceano` (azul), `floresta` (verde). Carregue `assets/temas/<nome>.css` depois do CSS original e ponha `data-estilo="<nome>"` no `<html>`. Peças extras (cartões de número grande, blocos, anel, anilhas, calendário de calor, faixa por hora): `assets/temas/pecas.css`, classes `.vr-*`.
+
+As versões e peças `.vr-*` são acréscimos desta skill, não do design original: não as atribua a Matheus Mongarde.
+
 ## Antes de codar
 
 1. Abra as imagens de `assets/telas/` que mais parecem com o pedido. Elas são a referência que manda: CSS certo com composição errada não parece o original.

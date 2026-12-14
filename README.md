@@ -13,13 +13,29 @@ Skill para o Claude Code que aplica em qualquer sistema o visual do [ZapFlow OS]
 
 ## Instalar
 
-Baixe esta pasta e, dentro dela, rode:
+macOS e Linux:
 
 ```bash
-mkdir -p ~/.claude/skills && cp -R skill/estilo-mongarde ~/.claude/skills/
+curl -fsSL https://raw.githubusercontent.com/xCONEx/estilo-mongarde/main/install.sh | bash
 ```
 
-No Windows, copie `skill/estilo-mongarde` para `%USERPROFILE%\\.claude\\skills\\`.
+Windows (PowerShell):
+
+```powershell
+irm https://raw.githubusercontent.com/xCONEx/estilo-mongarde/main/install.ps1 | iex
+```
+
+É preciso ter o `git`. Se preferir ler antes de rodar, baixe o arquivo e abra.
+
+## Atualizar
+
+Rode o mesmo comando de instalação. Para só consultar se há versão nova:
+
+```bash
+bash ~/.estilo-mongarde/install.sh --check
+```
+
+A skill também consulta ao ser usada e avisa. Ela não atualiza sozinha. Novidades em [CHANGELOG.md](CHANGELOG.md).
 
 ## Usar
 
@@ -30,6 +46,12 @@ No Claude Code, dentro do seu projeto:
 ```
 
 Sem Claude Code: copie `styles.css` e `kit.css` de `skill/estilo-mongarde/assets/original/`, nessa ordem.
+
+## Versões
+
+![Versão energia](previews/academia.png)
+
+`energia`, `oceano` e `floresta` mudam cor e fundo por cima do original. São acréscimos deste pacote, não do design do Mongarde.
 
 ## O que vem
 
