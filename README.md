@@ -1,6 +1,6 @@
 # Estilo Mongarde
 
-Skill para o Claude Code que aplica em qualquer sistema o visual do [ZapFlow OS](https://github.com/matheusmongarde/zapflow).
+Skill para Claude Code, Codex e outras IAs que aplica em qualquer sistema o visual do [ZapFlow OS](https://github.com/matheusmongarde/zapflow).
 
 **O estilo é de [Matheus Mongarde](https://github.com/matheusmongarde).** Este pacote só o organiza como skill. Licença MIT (veja `LICENSE`).
 
@@ -25,6 +25,13 @@ Windows (PowerShell):
 irm https://raw.githubusercontent.com/xCONEx/estilo-mongarde/main/install.ps1 | iex
 ```
 
+O instalador coloca a skill em dois lugares:
+
+| Pasta | Quem lê |
+|---|---|
+| `~/.claude/skills/estilo-mongarde` | Claude Code |
+| `~/.agents/skills/estilo-mongarde` | Codex e outras ferramentas que seguem o padrão [Agent Skills](https://agentskills.io) |
+
 É preciso ter o `git`. Se preferir ler antes de rodar, baixe o arquivo e abra.
 
 ## Atualizar
@@ -45,7 +52,21 @@ No Claude Code, dentro do seu projeto:
 /estilo-mongarde aplica no meu sistema, mostra o plano antes
 ```
 
-Sem Claude Code: copie `styles.css` e `kit.css` de `skill/estilo-mongarde/assets/original/`, nessa ordem.
+No Codex (ou digite `/skills` para ver a lista):
+
+```
+$estilo-mongarde aplica no meu sistema, mostra o plano antes
+```
+
+Em outra IA que não carrega skills sozinha, peça:
+
+```
+Leia ~/.agents/skills/estilo-mongarde/SKILL.md e aplique esse estilo no meu sistema, mostra o plano antes
+```
+
+Para deixar fixo em um projeto, ponha essa frase no `AGENTS.md` dele.
+
+Sem IA: copie `styles.css` e `kit.css` de `skill/estilo-mongarde/assets/original/`, nessa ordem.
 
 ## Versões
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Instala e atualiza a skill estilo-mongarde (Claude Code). macOS e Linux.
+# Instala e atualiza a skill estilo-mongarde (Claude Code, Codex e outras IAs). macOS e Linux.
 #   bash install.sh              instala ou atualiza
 #   bash install.sh --check      só avisa se há versão nova (não muda nada)
 #   bash install.sh --uninstall  remove a skill
@@ -7,15 +7,33 @@ set -euo pipefail
 
 REPO="${MONGARDE_REPO:-https://github.com/xCONEx/estilo-mongarde.git}"
 BASE="${MONGARDE_HOME:-$HOME/.estilo-mongarde}"
-SKILLS="${CLAUDE_CONFIG_DIR:-$HOME/.claude}/skills"
-DEST="$SKILLS/estilo-mongarde"
+CLAUDE="${CLAUDE_CONFIG_DIR:-$HOME/.claude}/skills/estilo-mongarde"
+GERAL="$HOME/.agents/skills/estilo-mongarde"   # Codex e outras IAs
+
+# Copia a skill para $1. Uma cópia que não veio deste instalador é guardada antes.
+colocar() {
+  local dest="$1" nome="$2"
+  mkdir -p "$(dirname "$dest")"
+  if [ -d "$dest" ] && [ ! -f "$dest/.instalado-por-script" ]; then
+    local copia="$BASE-copia-anterior-$nome-$(date +%Y%m%d%H%M%S)"
+    mv "$dest" "$copia"
+    echo "A skill que já existia foi guardada em $copia"
+  fi
+  rm -rf "$dest"
+  cp -R "$BASE/skill/estilo-mongarde" "$dest"
+  touch "$dest/.instalado-por-script"
+}
 
 main() {
   command -v git >/dev/null || { echo "Instale o git e rode de novo." >&2; exit 1; }
   local modo="${1:-}"
 
   if [ "$modo" = "--uninstall" ]; then
-    rm -rf "$DEST" "$BASE"
+    local d
+    for d in "$CLAUDE" "$GERAL"; do
+      if [ -f "$d/.instalado-por-script" ]; then rm -rf "$d"; fi
+    done
+    rm -rf "$BASE"
     echo "Skill removida."
     return
   fi
@@ -41,24 +59,21 @@ main() {
     git clone -q --depth 1 "$REPO" "$BASE"
   fi
 
-  mkdir -p "$SKILLS"
-  # Uma cópia que não veio deste instalador é guardada antes de ser trocada.
-  if [ -d "$DEST" ] && [ ! -f "$DEST/.instalado-por-script" ]; then
-    local copia="$BASE-copia-anterior-$(date +%Y%m%d%H%M%S)"
-    mv "$DEST" "$copia"
-    echo "A skill que já existia foi guardada em $copia"
-  fi
-  rm -rf "$DEST"
-  cp -R "$BASE/skill/estilo-mongarde" "$DEST"
-  touch "$DEST/.instalado-por-script"
+  colocar "$CLAUDE" claude
+  colocar "$GERAL" geral
 
   local agora; agora="$(cat "$BASE/VERSION")"
   if [ -n "$antes" ] && [ "$antes" != "$agora" ]; then
     echo "Atualizado: $antes -> $agora"
   else
-    echo "Pronto: versão $agora em $DEST"
+    echo "Pronto: versão $agora"
   fi
+  echo "  Claude Code:      $CLAUDE"
+  echo "  Codex e outras:   $GERAL"
+  echo
   echo "No Claude Code: /estilo-mongarde aplica no meu sistema, mostra o plano antes"
+  echo "No Codex:       \$estilo-mongarde aplica no meu sistema, mostra o plano antes"
+  echo "Em outra IA:    Leia $GERAL/SKILL.md e aplique no meu sistema"
 }
 
 main "$@"
