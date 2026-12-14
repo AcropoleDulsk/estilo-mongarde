@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estilo Mongarde</title>
+<!-- Estilo de Matheus Mongarde (ZapFlow OS, MIT). -->
+<link rel="stylesheet" href="mongarde.css">
+<link rel="stylesheet" href="mongarde-vidro.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <strong style="padding:6px 10px">Seu Sistema</strong>
+    <nav class="nav-list">
+      <button class="nav-item active"><span class="nav-item-left">Minha mesa</span></button>
+      <button class="nav-item"><span class="nav-item-left">Lançamentos</span><span class="nav-count">128</span></button>
+      <button class="nav-item"><span class="nav-item-left">Contas a pagar</span><span class="nav-count">12</span></button>
+      <button class="nav-item"><span class="nav-item-left">Relatórios</span></button>
+    </nav>
+  </aside>
+  <main class="main-area">
+    <header style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px">
+      <h1 style="margin:0;font-size:26px">Financeiro</h1>
+      <button class="btn btn-acao">+ Novo lançamento</button>
+    </header>
+
+    <div class="k-kpis" style="--k-cols:4">
+      <div class="k-kpi is-destaque"><span class="k-kpi-topo"><span class="k-ico tom-escuro">$</span><span class="k-kpi-rot">Saldo</span></span><span class="k-kpi-valor">R$ 96 mil</span><span class="k-kpi-sub">3 contas</span></div>
+      <div class="k-kpi"><span class="k-kpi-topo"><span class="k-ico tom-ok">↑</span><span class="k-kpi-rot">A receber</span></span><span class="k-kpi-valor">R$ 42 mil</span><span class="k-kpi-sub">18 títulos</span></div>
+      <div class="k-kpi"><span class="k-kpi-topo"><span class="k-ico tom-alerta">↓</span><span class="k-kpi-rot">A pagar</span></span><span class="k-kpi-valor">R$ 17 mil</span><span class="k-kpi-sub">12 contas</span></div>
+      <div class="k-kpi"><span class="k-kpi-topo"><span class="k-ico tom-erro">!</span><span class="k-kpi-rot">Vencido</span></span><span class="k-kpi-valor">R$ 3 mil</span><span class="k-kpi-sub">2 clientes</span></div>
+    </div>
+
+    <div class="ci" style="margin-top:14px">
+      <section class="ci-cartoes">
+        <article class="ci-cartao">
+          <header><span class="ci-redondo ci-redondo-claro">↗</span><h3>Recebido no mês</h3></header>
+          <p class="ci-numero"><strong class="num">R$ 64 mil</strong><span><b class="is-sobe">+12%</b> / mês passado</span></p>
+          <div class="ci-semi">
+            <svg viewBox="0 0 240 132">
+              <defs><linearGradient id="g"><stop offset="0%" stop-color="var(--ci-acento)"/><stop offset="100%" stop-color="var(--ci-acento-claro)"/></linearGradient></defs>
+              <path d="M 20 122 A 100 100 0 0 1 220 122" class="ci-trilho" pathLength="100"/>
+              <path d="M 20 122 A 100 100 0 0 1 220 122" class="ci-arco" stroke="url(#g)" pathLength="100" stroke-dasharray="72 100"/>
+            </svg>
+            <div class="ci-semi-centro"><small>Meta do mês</small><strong class="num">72%</strong></div>
+          </div>
+        </article>
+        <article class="ci-cartao">
+          <header><span class="ci-redondo ci-redondo-claro">≡</span><h3>Contas em dia</h3></header>
+          <p class="ci-numero"><strong class="num">83%</strong><span><b class="is-desce">2</b> atrasadas de 12</span></p>
+        </article>
+      </section>
+    </div>
+
+    <section class="k-painel" style="margin-top:14px">
+      <header class="k-painel-cab"><div class="k-painel-tit"><h3>Próximos vencimentos</h3><p>Os 2 primeiros</p></div></header>
+      <p><span class="k-pil tom-alerta">Vence hoje</span> Aluguel do estúdio · R$ 4.200</p>
+      <p><span class="k-pil tom-ok">Pago</span> Internet · R$ 320</p>
+    </section>
+  </main>
+</div>
+</body>
+</html>

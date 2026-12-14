@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Novo lançamento · Estilo Mongarde</title>
+<!-- Estilo de Matheus Mongarde (ZapFlow OS, MIT). Dados fictícios. -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300..800&display=swap">
+<link rel="stylesheet" href="../skill/estilo-mongarde/assets/mongarde.css">
+<link rel="stylesheet" href="../skill/estilo-mongarde/assets/mongarde-vidro.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <strong style="padding:6px 10px">Seu Sistema</strong>
+    <nav class="nav-list"><a class="nav-item" href="financeiro.html" style="text-decoration:none"><span class="nav-item-left">Financeiro</span></a><a class="nav-item" href="clientes.html" style="text-decoration:none"><span class="nav-item-left">Clientes</span></a><a class="nav-item active" href="lancamento.html" style="text-decoration:none"><span class="nav-item-left">Novo lançamento</span></a></nav>
+  </aside>
+  <main class="main-area">
+    <header style="display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:16px">
+      <h1 style="margin:0;font-size:26px">Novo lançamento</h1>
+      <span style="display:flex;gap:8px">
+        <button class="btn btn-quieto" onclick="const h=document.documentElement;h.dataset.theme=h.dataset.theme==='dark'?'':'dark'">Tema</button>
+        <button class="btn btn-acao">Salvar</button>
+      </span>
+    </header>
+<section class="k-painel" style="margin-top:14px"><header class="k-painel-cab"><div class="k-painel-tit"><h3>Dados do lançamento</h3><p>Formulário de exemplo</p></div></header><div style="display:grid;gap:14px;max-width:560px"><label style="display:grid;gap:6px;font-size:13px;color:var(--tinta-2)">Descrição<input class="input" placeholder="Ex.: diária de gravação"></label><label style="display:grid;gap:6px;font-size:13px;color:var(--tinta-2)">Valor<input class="input" inputmode="decimal" placeholder="R$ 0,00"></label><label style="display:grid;gap:6px;font-size:13px;color:var(--tinta-2)">Vencimento<input class="input" type="date"></label><label style="display:grid;gap:6px;font-size:13px;color:var(--tinta-2)">Categoria<select class="input" style="-webkit-appearance:none;appearance:none"><option>Serviço</option><option>Equipamento</option><option>Fixo</option></select></label><span style="display:flex;gap:8px"><button class="btn btn-acao">Salvar</button><button class="btn">Cancelar</button><button class="btn btn-perigo">Excluir</button></span></div></section>
+  </main>
+</div>
+</body>
+</html>
