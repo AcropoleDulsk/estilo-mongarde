@@ -8,6 +8,7 @@ Skill para o Claude Code que aplica em qualquer sistema o visual do [ZapFlow OS]
 |---|---|
 | ![Financeiro claro](previews/financeiro.png) | ![Financeiro escuro](previews/financeiro-escuro.png) |
 | ![Clientes](previews/clientes.png) | ![Formulário](previews/lancamento.png) |
+| ![Menu recolhido](previews/financeiro-recolhido.png) | |
 | ![Componentes](previews/componentes.png) | ![Componentes escuro](previews/componentes-escuro.png) |
 
 ## Instalar
@@ -37,6 +38,7 @@ Sem Claude Code: copie `styles.css` e `kit.css` de `skill/estilo-mongarde/assets
 - `assets/componentes/`: componentes React (indicadores, gráficos, medidores, busca, animações).
 - `assets/codigo-telas/`: o código das telas originais, como referência.
 - `assets/telas/`: imagens das telas originais.
+- Menu lateral que recolhe, gaveta no celular, barra de cima e entrada animada (`assets/casca.js` para quem não usa React).
 - `references/`: padrões de composição, mapa de ícones e índice de classes.
 - `exemplos/`: financeiro, clientes, formulário e componentes. Abra no navegador; o botão **Tema** alterna claro e escuro. Os dados são fictícios e a fonte vem do Google Fonts.
 

@@ -35,3 +35,15 @@ No tema escuro, o rótulo dos cartões `.is-pastel` fica apagado. Se usar, acres
 ```css
 [data-theme='dark'] .k-kpi.is-pastel :is(.k-kpi-rot, .k-kpi-sub, .k-ico) { color: #111318; }
 ```
+
+## Menu lateral e barra de cima
+Marcação completa e funcionando em `exemplos/` do repositório e em `assets/codigo-telas/App.tsx`. Sem framework, use `assets/casca.js`.
+
+- **Recolher:** `.app-shell.sidebar-mini` + `.sidebar.mini`; botão `.sb-mid-toggle` na borda. Recolhido, não renderize os textos (ficam só ícones e `.nav-badge-dot`).
+- **Celular:** `.topbar-menu-btn` abre com `.app-shell.menu-aberto`; `.menu-fundo` fecha.
+- **Entrada animada:** classe `.entra` na `.app-shell` por 1,5s, só no primeiro carregamento. O menu entra de lado e o conteúdo sobe.
+- **Troca de ambiente:** `trocarDeAmbiente()` em `assets/componentes/animacoes.ts` (View Transitions).
+- **Barra de cima:** `header.moldura` > `.topbar-left` (menu, `h1.titulo-tela`, `.topbar-pill-date`) · `.topbar-theme-pill` > `.topbar-theme-btn(.on)` · `.moldura-acoes` > `.topbar-circle-btn`, `.topbar-profile-btn`, `.btn.btn-acao`.
+
+## Cartões com seta (bento)
+`.bento-grid-4` > `article.bento-card` > `.bento-head` (`.bento-title`, `.bento-sub`, `button.bento-arrow`), `.bento-big`, `.bento-meta-row`. Visuais prontos em `assets/componentes/BentoWidgets.tsx` (curva, barras da semana, blocos, anel, energia, onda).
