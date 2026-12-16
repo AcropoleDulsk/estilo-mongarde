@@ -2,7 +2,7 @@
 
 Para página de divulgação. Inspirado em [deidegraca.com.br](https://deidegraca.com.br), de Matheus Mongarde. O código e os bonecos daqui são próprios: **não copie os personagens, textos, imagens ou arquivos do site dele**. Crie a turma do projeto do usuário.
 
-Exemplo completo no repositório: `exemplos/vitrine.html`. Comece por ele.
+Os exemplos ficam no repositório, fora da pasta da skill: [página completa](https://github.com/xCONEx/estilo-mongarde/blob/main/exemplos/vitrine.html), [peças extras](https://github.com/xCONEx/estilo-mongarde/blob/main/exemplos/vitrine-pecas.html) e [tutorial com página mínima](https://github.com/xCONEx/estilo-mongarde/blob/main/docs/vitrine.md).
 
 ## O que faz parecer
 
@@ -47,6 +47,46 @@ Eles andam sozinhos, piscam, olham para o mouse, acenam e pulam ao ser escolhido
 ## Demo
 
 Escolha a tarefa mais comum do produto e deixe a pessoa fazê-la em até um minuto. `passos` são as etapas, `vezes` quantas repetições, `ajustes` os números que ela muda, `soma` o que entra no placar e `pausa` a tela de contagem (opcional). Use dados inventados e diga que são de exemplo.
+
+## Peças extras
+
+Copie também `pecas.css` e `pecas.js`, carregados depois de `vitrine.css` e `vitrine.js`. Escolha **uma** por produto, a que mais parece com o uso real.
+
+```js
+const V = MongardeVitrine;
+
+// cartas: aprovar ou passar, arrastando ou nos botões
+V.cartas(caixa, { titulo, aprovar: 'Aprovar', passar: 'Passar', mascote,
+  cartas: [{ de: 'Estoque', sobre: 'Compra da semana', destaque: 'Faltam 12 kg.', texto: 'Acaba na quinta.', sim: 'Pedido feito.', nao: 'Fica para depois.' }],
+  fim: (aprovadas, total) => ({ nome: 'Dia resolvido.', texto: `${aprovadas} de ${total}.` }) });
+
+// conversa: respostas prontas, por botão ou palavra-chave (ignora acento e maiúscula)
+V.conversa(caixa, { nome, status: 'online', inicio: ['Oi!'],
+  respostas: [{ pergunta: 'Quanto custa?', chaves: ['preço', 'quanto'], resposta: 'R$ 45.' }],
+  semResposta: 'Vou chamar alguém.', aoResponder: (resposta, quantas) => {} });
+
+// trocas: cada decisão liga a classe tem-<id> em `pagina`; escreva o CSS de cada uma
+V.trocas(caixa, { pagina, decisoes: [{ id: 'cor', nome: 'Escolher uma cor' }], placar: (faltam) => 'problemas', tudo: 'Arrumar tudo', volta: 'Voltar', mascote });
+
+// cofre: brincadeira, não segurança. Prêmio de verdade se confere no servidor, em `confere` (aceita Promise)
+V.cofre(caixa, { titulo, casas: 3, confere: (codigo) => codigo === '612', dicas: ['...'], premio: { nome, texto, link, acao }, mascote });
+
+// rolagem: põe --p (0 a 1) na seção e liga cada .vt-passo na sua faixa
+V.rolagem(secao, (p) => {});
+```
+
+`trocas` fica ao lado da página dentro de `.vt-antes-depois`. A marcação da `rolagem`:
+
+```html
+<section class="vt-rolagem" style="--altura: 350vh"><div class="vt-fixo">
+  <video src="cena.mp4" muted playsinline preload="auto"></video>
+  <p class="vt-passo" data-de="0" data-ate=".4">Role.</p>
+</div></section>
+```
+
+O vídeo é opcional: sem ele, anime com `calc(var(--p) * ...)`. Com ele, use MP4 curto e com muitos quadros-chave (`ffmpeg -i entrada.mp4 -an -c:v libx264 -g 8 -movflags +faststart cena.mp4`), senão a rolagem engasga.
+
+Várias cores na mesma página: ponha `--vt-cor` e `--vt-tinta` em cada seção, e `--vt-depois` com a cor da próxima, para a onda emendar.
 
 ## Cuidados
 

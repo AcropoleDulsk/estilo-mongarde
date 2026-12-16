@@ -76,10 +76,21 @@ Sem IA: copie `styles.css` e `kit.css` de `skill/estilo-mongarde/assets/original
 
 ## Vitrine: landing page com bonecos 3D
 
-![Modo vitrine](previews/vitrine.png)
-![Desfile de bonecos](previews/vitrine-bonecos.png)
+![Bonecos andando](previews/vitrine-animada.gif)
 
-Topo em cor chapada, demo jogável e uma turma de bonecos de pelúcia que andam, acenam e seguem o mouse. Peça `/estilo-mongarde faz uma landing no modo vitrine` ou abra `exemplos/vitrine.html`.
+| Página | Demos |
+|---|---|
+| ![Modo vitrine](previews/vitrine.png) | ![Demos da vitrine](previews/vitrine-pecas.png) |
+
+Topo em cor chapada, bonecos de pelúcia que andam, acenam e seguem o mouse, e seis demos para escolher: etapas, cartas, conversa, antes e depois, cofre e rolagem.
+
+Peça dizendo o que vende, a cor, os bonecos e a demo:
+
+```
+/estilo-mongarde faz uma landing no modo vitrine para minha barbearia, cor verde, com três robozinhos e uma demo de conversa
+```
+
+**[Tutorial: como usar a vitrine](docs/vitrine.md)**, com página pronta para copiar. Exemplos: `exemplos/vitrine.html` e `exemplos/vitrine-pecas.html`.
 
 Inspirado em [deidegraca.com.br](https://deidegraca.com.br), de Matheus Mongarde. O código e os bonecos são deste pacote; os personagens do site dele não estão incluídos. Usa [Three.js](https://threejs.org) (MIT), carregado do jsDelivr.
 
@@ -91,9 +102,9 @@ Inspirado em [deidegraca.com.br](https://deidegraca.com.br), de Matheus Mongarde
 - `assets/codigo-telas/`: o código das telas originais, como referência.
 - `assets/telas/`: imagens das telas originais.
 - Menu lateral que recolhe, gaveta no celular, barra de cima e entrada animada (`assets/casca.js` para quem não usa React).
-- `assets/vitrine/`: modo vitrine (CSS, comportamento e motor dos bonecos).
+- `assets/vitrine/`: modo vitrine (CSS, comportamento, motor dos bonecos e demos extras).
 - `references/`: padrões de composição, modo vitrine, mapa de ícones e índice de classes.
-- `exemplos/`: financeiro, clientes, formulário, componentes, academia e vitrine. Abra no navegador; o botão **Tema** alterna claro e escuro. Os dados são fictícios e a fonte vem do Google Fonts.
+- `exemplos/`: financeiro, clientes, formulário, componentes, academia, vitrine e peças da vitrine. Abra no navegador; o botão **Tema** alterna claro e escuro. Os dados são fictícios e a fonte vem do Google Fonts.
 
 O logo e o mascote do ZapFlow não fazem parte do pacote.
 

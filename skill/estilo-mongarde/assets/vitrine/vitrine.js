@@ -88,5 +88,5 @@
 
   const liga = () => { entradas(); document.querySelectorAll('.vt-vira').forEach(vira); document.querySelectorAll('.vt-abas').forEach(abas); };
   document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', liga) : liga();
-  window.MongardeVitrine = { demo, rua };
+  window.MongardeVitrine = { demo, rua, util: { el, botao, repete, num, parado } };
 })();

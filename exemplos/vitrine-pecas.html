@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Peças da vitrine · Estilo Mongarde</title>
+<!-- Inspirado nas demos de deidegraca.com.br, de Matheus Mongarde. Código, textos e bonecos próprios. Marcas e dados fictícios. -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Passion+One:wght@700;900&family=Source+Sans+3:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="../skill/estilo-mongarde/assets/vitrine/vitrine.css">
+<link rel="stylesheet" href="../skill/estilo-mongarde/assets/vitrine/pecas.css">
+<style>
+  /* cada seção com a sua cor */
+  #cartas { --vt-cor: #a9c6ff; --vt-tinta: #0b1638; --vt-depois: #c9ee55; } #conversa { --vt-cor: #c9ee55; --vt-tinta: #1a2204; --vt-depois: #ffa3bd; } #trocas { --vt-cor: #ffa3bd; --vt-tinta: #35060f; --vt-depois: #ff7a6b; } #cofre { --vt-cor: #ff7a6b; --vt-tinta: #2e0505; }
+  .vt-capa { padding-bottom: clamp(120px, 13vw, 190px); } .vt-capa h2 { font-size: clamp(46px, 7vw, 116px); }
+  /* o cartaz que melhora a cada decisão: cada classe tem-* é uma troca */
+  .cartaz { display: grid; align-content: center; justify-items: start; gap: 16px; min-height: 480px; padding: clamp(24px, 4vw, 60px); background: linear-gradient(135deg, #ede9fe, #fce7f3); color: #8b8fa0; font-family: system-ui, sans-serif; }
+  .cartaz b { font-size: clamp(26px, 2.7vw, 40px); line-height: 1.1; color: #4c3fb5; } .cartaz span { padding: 10px 18px; border-radius: 10px; background: linear-gradient(90deg, #6366f1, #a855f7); color: #fff; font-size: 14px; } .cartaz .bom, .cartaz.tem-assunto .ruim { display: none; } .cartaz.tem-assunto .bom { display: inline; }
+  .cartaz.tem-cor { background: #f6c445; color: #3c2300; } .cartaz.tem-cor b { color: #3c2300; } .cartaz.tem-cor span { background: #3c2300; color: #f6c445; }
+  .cartaz.tem-letra b { font: 900 clamp(44px, 5.4vw, 84px)/.88 'Passion One', sans-serif; } .cartaz.tem-letra { font: 19px/1.4 'Source Sans 3', sans-serif; } .cartaz.tem-botao span { padding: 16px 30px; border-radius: 99px; font-size: 19px; font-weight: 700; }
+  /* o pão que cresce com a rolagem usa só a variável --p */
+  .pao { width: calc(130px + var(--p) * min(46vw, 420px)); aspect-ratio: 1.5; border-radius: 50% 50% 44% 44% / 62% 62% 38% 38%; background: color-mix(in srgb, #c9792f calc(var(--p) * 100%), #f3dfb8); box-shadow: inset 0 -22px 40px rgb(90 40 0 / .28), 0 0 calc(var(--p) * 140px) rgb(255 150 40 / .45); margin-bottom: 18vh; }
+  .graus { position: absolute; top: 9vh; right: var(--vt-margem); font: 900 clamp(60px, 10vw, 150px)/.8 var(--vt-titulo); color: var(--vt-ouro); font-variant-numeric: tabular-nums; }
+</style>
+</head>
+<body class="vt">
+<main>
+  <section class="vt-capa" id="cartas"><div class="vt-barra"><a class="vt-marca" href="./vitrine.html">fornada</a><a href="./vitrine.html">Ver os bonecos</a></div>
+    <div class="vt-capa-grade"><div><h1>Eles sugerem. Você decide.</h1><p class="vt-sub">Arraste para a direita para aprovar e para a esquerda para passar.</p></div><div class="vt-demo"><img class="vt-mascote" alt="" hidden><div data-caixa></div></div></div>
+    <svg class="vt-onda" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 70c240-60 420 40 720 10s480-60 720-10v50H0z"/></svg></section>
+  <section class="vt-capa" id="conversa"><div class="vt-capa-grade"><div><h2>Converse como cliente.</h2><p class="vt-sub">Toque numa pergunta ou escreva a sua.</p><p class="vt-sub"><b id="pedidos">Nenhuma pergunta respondida ainda.</b></p></div><div class="vt-demo"><img class="vt-mascote" alt="" hidden><div data-caixa></div></div></div>
+    <svg class="vt-onda" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 60c260 50 460-40 740-10s440 50 700-10v80H0z"/></svg></section>
+  <section class="vt-capa" id="trocas"><h2>Quatro decisões. Outro cartaz.</h2><p class="vt-sub">Ligue uma por uma e veja o que muda.</p>
+    <div class="vt-antes-depois"><div class="cartaz"><b><i class="ruim" style="font-style:normal">Soluções inovadoras em panificação ✨</i><i class="bom" style="font-style:normal">Pão quente às seis.</i></b><div><i class="ruim" style="font-style:normal">Excelência e qualidade para você e sua família.</i><i class="bom" style="font-style:normal">Francês a R$ 0,90. Rua das Flores, 12.</i></div><span><i class="ruim" style="font-style:normal">Saiba mais</i><i class="bom" style="font-style:normal">Reservar o meu</i></span></div><div data-caixa></div></div>
+    <svg class="vt-onda" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 70c240-60 420 40 720 10s480-60 720-10v50H0z"/></svg></section>
+  <section class="vt-capa" id="cofre"><div class="vt-capa-grade"><div><h2>Abriu, é seu.</h2><p class="vt-sub">Três números abrem a porta. As dicas contam quais.</p></div><div class="vt-demo"><img class="vt-mascote" alt="" hidden><div data-caixa></div></div></div>
+    <svg class="vt-onda" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 60c260 50 460-40 740-10s440 50 700-10v80H0z"/></svg></section>
+  <section class="vt-rolagem" id="rolagem"><div class="vt-fixo"><div class="graus" aria-hidden="true">20°</div><div class="pao" aria-hidden="true"></div><p class="vt-passo" data-de="0" data-ate=".3">Role. Ele cresce.</p><p class="vt-passo" data-de=".36" data-ate=".66">Agora está dourando.</p><p class="vt-passo" data-de=".74" data-ate="1">Pronto. Cuidado, quente.</p></div></section>
+</main>
+<footer class="vt-pe">Peças do modo vitrine. Estilo inspirado em Matheus Mongarde.</footer>
+<script src="../skill/estilo-mongarde/assets/vitrine/desfile.js"></script>
+<script src="../skill/estilo-mongarde/assets/vitrine/vitrine.js"></script>
+<script src="../skill/estilo-mongarde/assets/vitrine/pecas.js"></script>
+<script>
+const V = MongardeVitrine, caixa = (id) => document.querySelector(`#${id} [data-caixa]`), mascote = (id) => document.querySelector(`#${id} .vt-mascote`);
+(async () => {
+  for (const [id, item] of [['cartas', { cor: '#3f6fe8', forma: 'cubo', rosto: 'tela', acessorio: 'antena' }], ['conversa', { cor: '#7cb518', forma: 'gota', acessorio: 'folha' }], ['cofre', { cor: '#c92a42', forma: 'bola', rosto: 'pisca', acessorio: 'bone' }]]) { const m = mascote(id); m.src = await MongardeDesfile.retrato(item); m.hidden = false; }
+})().catch(() => {});
+V.cartas(caixa('cartas'), { titulo: 'Padaria de exemplo', mascote: mascote('cartas'),
+  cartas: [
+    { de: 'Redes sociais', sobre: 'Post para sexta, 7h', destaque: 'O pão saiu. Você ainda está na cama?', sim: 'Aprovado. Sai na sexta, às 7h.', nao: 'Passou. Amanhã vem outra ideia.' },
+    { de: 'Estoque', sobre: 'Compra da semana', destaque: 'Faltam 12 kg de farinha.', texto: 'No ritmo de agora, acaba na quinta.', sim: 'Aprovado. O pedido vai ao fornecedor.', nao: 'Passou. Ele avisa de novo na quarta.' },
+    { de: 'Atendimento', sobre: 'Resposta para a Célia', destaque: 'Temos bolo sem lactose, sim.', texto: 'Ela quer um para sábado.', sim: 'Aprovado. A resposta foi enviada.', nao: 'Passou. A conversa fica com você.' },
+  ], fim: (sims, total) => ({ nome: 'Dia resolvido.', texto: `Você decidiu ${total} coisas e aprovou ${sims}.` }) });
+V.conversa(caixa('conversa'), { nome: 'Padaria de exemplo', inicio: ['Oi! Aqui é a Fornada. Como posso ajudar?'],
+  respostas: [
+    { pergunta: 'Que horas sai o pão?', chaves: ['hora', 'abre', 'pão'], resposta: 'A primeira fornada sai às 6h. A da tarde, às 16h.' },
+    { pergunta: 'Quanto custa um bolo?', chaves: ['bolo', 'preço', 'custa', 'quanto'], resposta: 'O de 1 kg sai por R$ 68. Quer reservar?' },
+    { pergunta: 'Vocês entregam?', chaves: ['entrega', 'frete'], resposta: 'Sim, até 3 km, com pedido feito até as 15h.' },
+  ], semResposta: 'Essa eu não sei. Já chamei alguém da equipe.', aoResponder: (r, n) => { document.getElementById('pedidos').textContent = n === 1 ? '1 pergunta respondida.' : `${n} perguntas respondidas.`; V.util.repete(mascote('conversa'), 'is-oba'); } });
+V.trocas(caixa('trocas'), { pagina: document.querySelector('.cartaz'), decisoes: [{ id: 'assunto', nome: 'Dizer o que vende' }, { id: 'cor', nome: 'Escolher uma cor' }, { id: 'letra', nome: 'Aumentar o título' }, { id: 'botao', nome: 'Um botão de verdade' }], placar: (n) => (n ? (n === 1 ? 'problema no cartaz' : 'problemas no cartaz') : 'problemas. Pode imprimir.'), tudo: 'Arrumar tudo', volta: 'Estragar de novo' });
+V.cofre(caixa('cofre'), { titulo: 'Cofre da casa', casas: 3, mascote: mascote('cofre'), confere: (c) => c === '612', dicas: ['O primeiro é a hora da primeira fornada.', 'Os outros dois são o número da padaria no cartaz.'], premio: { nome: 'Um pão doce.', texto: 'Mostre esta tela no balcão de exemplo.', link: './vitrine.html', acao: 'Conhecer a turma' } });
+const graus = document.querySelector('.graus'); V.rolagem(document.getElementById('rolagem'), (p) => (graus.textContent = `${Math.round(20 + p * 200)}°`));
+</script>
+</body>
+</html>

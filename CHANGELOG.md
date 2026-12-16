@@ -1,5 +1,12 @@
 # Novidades
 
+## 2.3.0
+
+- Cinco demos novas no modo `vitrine`: cartas de aprovar ou passar, conversa, antes e depois com placar, cofre com dicas e cena que anda com a rolagem. Exemplo em `exemplos/vitrine-pecas.html`.
+- Tutorial passo a passo em `docs/vitrine.md`, com página pronta para copiar, cores e solução de problemas.
+- Animação dos bonecos e imagem das demos no README.
+- A onda do topo emenda na cor da seção seguinte (`--vt-depois`).
+
 ## 2.2.0
 
 - Modo `vitrine`, para landing page, inspirado em deidegraca.com.br, de Matheus Mongarde. Código e bonecos próprios.

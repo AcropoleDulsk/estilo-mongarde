@@ -11,7 +11,7 @@
 .vt :is(h1, h2, h3, p) { margin: 0; } .vt img { display: block; max-width: 100%; } :where(.vt) button { font: inherit; color: inherit; } .vt [hidden] { display: none !important; }
 .vt :is(h1, h2) { font-family: var(--vt-titulo); font-weight: 900; line-height: .88; text-wrap: balance; }
 .vt h2 { font-size: clamp(40px, 5.4vw, 88px); }
-.vt :focus-visible { outline: 3px solid var(--vt-ouro); outline-offset: 3px; border-radius: 10px; }
+.vt :focus-visible { outline: 3px solid var(--vt-ouro); outline-offset: 3px; }
 
 .vt-bt { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 52px; padding: 0 26px; border: 0; border-radius: 99px; background: var(--vt-ouro); color: #120d02; font-weight: 700; text-decoration: none; white-space: nowrap; cursor: pointer; transition: transform .16s var(--vt-sai), filter .16s; }
 .vt-bt:hover { transform: translateY(-2px); filter: brightness(1.07); } .vt-bt:active { transform: scale(.97); }
@@ -24,7 +24,7 @@
 .vt-marca { font: 700 27px/1 var(--vt-titulo); text-decoration: none; }
 .vt-capa-grade { display: grid; grid-template-columns: minmax(0, 1fr) clamp(340px, 29vw, 430px); gap: clamp(32px, 5vw, 88px); align-items: center; margin-top: 28px; }
 .vt-capa h1 { font-size: clamp(50px, 8.4vw, 146px); } .vt-sub { margin: 26px 0 30px !important; max-width: 30em; font-size: clamp(19px, 1.5vw, 23px); line-height: 1.4; }
-.vt-onda { position: absolute; left: 0; bottom: -1px; width: 100%; height: clamp(60px, 8vw, 130px); color: var(--vt-noite); }
+.vt-onda { position: absolute; left: 0; bottom: -1px; width: 100%; height: clamp(60px, 8vw, 130px); color: var(--vt-depois, var(--vt-noite)); }
 
 /* palavra riscada que vira outra: <span class="vt-vira" data-novo="de graça">pago</span> */
 .vt-vira { position: relative; display: inline-block; } .vt-vira::after { content: ''; position: absolute; left: -4%; right: -4%; top: 48%; height: .1em; background: #e5202e; transform: rotate(-3deg); clip-path: inset(0 100% 0 0); }
