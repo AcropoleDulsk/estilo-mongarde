@@ -1,5 +1,12 @@
 # Novidades
 
+## 2.2.0
+
+- Modo `vitrine`, para landing page, inspirado em deidegraca.com.br, de Matheus Mongarde. Código e bonecos próprios.
+- Desfile de bonecos e robozinhos de pelúcia em 3D: andam, piscam, acenam, pulam e seguem o mouse. Quatro formas, quatro rostos e quatro acessórios.
+- Demo jogável com mascote, palavra riscada, abas e entrada ao rolar.
+- Guia em `references/vitrine.md` e exemplo em `exemplos/vitrine.html`.
+
 ## 2.1.0
 
 - O instalador também coloca a skill em `~/.agents/skills` (Codex e outras IAs).

@@ -1,6 +1,6 @@
 ---
 name: estilo-mongarde
-description: Aplica o estilo visual de Matheus Mongarde (o do ZapFlow OS) em qualquer interface - painel sóbrio em preto, branco e cinza, cartões muito arredondados, menu lateral flutuante, medidores de vidro com acento coral, temas claro e escuro. Use sempre que pedirem "estilo ZapFlow", "estilo Mongarde", "design do zapflow", "igual ao zapflow", ou um redesign/tela nova de dashboard, CRM, sistema financeiro ou painel administrativo "nesse estilo", mesmo sem citar o nome.
+description: Aplica o estilo visual de Matheus Mongarde (o do ZapFlow OS) em qualquer interface - painel sóbrio em preto, branco e cinza, cartões muito arredondados, menu lateral flutuante, medidores de vidro com acento coral, temas claro e escuro. Use sempre que pedirem "estilo ZapFlow", "estilo Mongarde", "design do zapflow", "igual ao zapflow", ou um redesign/tela nova de dashboard, CRM, sistema financeiro ou painel administrativo "nesse estilo", mesmo sem citar o nome. Também cobre o modo vitrine, para landing page no estilo do site deidegraca.com.br - bonecos ou robozinhos de pelúcia em 3D andando, mascote e demo jogável.
 ---
 
 # Estilo Mongarde
@@ -17,6 +17,11 @@ Se `~/.estilo-mongarde` existir, rode `bash ~/.estilo-mongarde/install.sh --chec
 Padrão é o original. Se o usuário pedir outra cara, ofereça: `energia` (fundo quente e coral, números condensados, para academia, loja, operação), `oceano` (azul), `floresta` (verde). Carregue `assets/temas/<nome>.css` depois do CSS original e ponha `data-estilo="<nome>"` no `<html>`. Peças extras (cartões de número grande, blocos, anel, anilhas, calendário de calor, faixa por hora): `assets/temas/pecas.css`, classes `.vr-*`.
 
 As versões e peças `.vr-*` são acréscimos desta skill, não do design original: não as atribua a Matheus Mongarde.
+
+## Painel ou vitrine
+
+- **Painel** (padrão): sistema, CRM, dashboard. Siga o resto deste arquivo.
+- **Vitrine**: landing page ou página de divulgação, "igual ao deidegraca", bonecos, robozinhos, mascote, demo jogável. Leia `references/vitrine.md` e use só `assets/vitrine/`. Não misture com `styles.css` e `kit.css` na mesma página.
 
 ## Antes de codar
 
@@ -60,6 +65,7 @@ Em projeto Tailwind, importe estes CSS depois do preflight e leve os tokens (`:r
 |---|---|
 | Como montar tela, janela, abas, conversa | `references/padroes.md` |
 | Ícone certo e tamanhos | `references/icones.md` (arquivos em `assets/icones/`) |
+| Landing page, bonecos 3D, demo jogável | `references/vitrine.md` (arquivos em `assets/vitrine/`) |
 | Achar uma classe | `references/classes.md`, depois `grep` em `assets/original/` |
 | Componentes React prontos | `assets/componentes/` (`Kit.tsx`, `Medidores.tsx`, `BuscaCliente.tsx`, animações) |
 | Como o original montou uma tela | `assets/codigo-telas/` (referência: depende dos dados dele, copie a marcação) |

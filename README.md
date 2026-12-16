@@ -74,6 +74,15 @@ Sem IA: copie `styles.css` e `kit.css` de `skill/estilo-mongarde/assets/original
 
 `energia`, `oceano` e `floresta` mudam cor e fundo por cima do original. São acréscimos deste pacote, não do design do Mongarde.
 
+## Vitrine: landing page com bonecos 3D
+
+![Modo vitrine](previews/vitrine.png)
+![Desfile de bonecos](previews/vitrine-bonecos.png)
+
+Topo em cor chapada, demo jogável e uma turma de bonecos de pelúcia que andam, acenam e seguem o mouse. Peça `/estilo-mongarde faz uma landing no modo vitrine` ou abra `exemplos/vitrine.html`.
+
+Inspirado em [deidegraca.com.br](https://deidegraca.com.br), de Matheus Mongarde. O código e os bonecos são deste pacote; os personagens do site dele não estão incluídos. Usa [Three.js](https://threejs.org) (MIT), carregado do jsDelivr.
+
 ## O que vem
 
 - `skill/estilo-mongarde/assets/original/`: o CSS completo do sistema (claro e escuro).
@@ -82,8 +91,9 @@ Sem IA: copie `styles.css` e `kit.css` de `skill/estilo-mongarde/assets/original
 - `assets/codigo-telas/`: o código das telas originais, como referência.
 - `assets/telas/`: imagens das telas originais.
 - Menu lateral que recolhe, gaveta no celular, barra de cima e entrada animada (`assets/casca.js` para quem não usa React).
-- `references/`: padrões de composição, mapa de ícones e índice de classes.
-- `exemplos/`: financeiro, clientes, formulário e componentes. Abra no navegador; o botão **Tema** alterna claro e escuro. Os dados são fictícios e a fonte vem do Google Fonts.
+- `assets/vitrine/`: modo vitrine (CSS, comportamento e motor dos bonecos).
+- `references/`: padrões de composição, modo vitrine, mapa de ícones e índice de classes.
+- `exemplos/`: financeiro, clientes, formulário, componentes, academia e vitrine. Abra no navegador; o botão **Tema** alterna claro e escuro. Os dados são fictícios e a fonte vem do Google Fonts.
 
 O logo e o mascote do ZapFlow não fazem parte do pacote.
 
