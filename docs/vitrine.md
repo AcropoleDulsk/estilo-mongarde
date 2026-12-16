@@ -103,7 +103,7 @@ Salve como `index.html` ao lado dos arquivos. Este exemplo já funciona:
 | Rosa | `#ffa3bd` | `#35060f` |
 | Coral | `#ff7a6b` | `#2e0505` |
 
-Cada seção pode ter a sua: ponha as variáveis nela. `--vt-depois` pinta a onda com a cor da seção seguinte.
+Cada seção pode ter a sua: ponha as variáveis nela. `--vt-depois` pinta a borda do topo com a cor da seção seguinte.
 
 ### 4. Crie seus bonecos
 
@@ -137,4 +137,4 @@ Cada seção pode ter a sua: ponha as variáveis nela. `--vt-depois` pinta a ond
 - **Nada aparece:** confira a ordem dos scripts (`desfile.js`, `vitrine.js`, `pecas.js`) e o `class="vt"` no `<body>`.
 - **O cofre não protege nada:** a senha fica no código da página. Cupom de verdade se confere no servidor.
 
-Inspirado em [deidegraca.com.br](https://deidegraca.com.br), de Matheus Mongarde. Código e bonecos próprios deste pacote: não use os personagens nem os textos do site dele.
+Inspirado em [deidegraca.com.br](https://deidegraca.com.br), de Matheus Mongarde. O código e os bonecos são deste pacote: não use os personagens nem os textos do site dele.

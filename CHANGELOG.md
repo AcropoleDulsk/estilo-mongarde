@@ -1,5 +1,11 @@
 # Novidades
 
+## 2.3.1
+
+- Vitrine com cara própria: borda de toldo, piso xadrez, barras de progresso, pausa que abre em círculo e outra comemoração do mascote.
+- Textos dos exemplos reescritos. Alguns estavam iguais ou muito próximos dos de deidegraca.com.br.
+- `.vt-onda` agora é `.vt-toldo`. Quem já usava deve trocar a classe e o SVG pelos do exemplo.
+
 ## 2.3.0
 
 - Cinco demos novas no modo `vitrine`: cartas de aprovar ou passar, conversa, antes e depois com placar, cofre com dicas e cena que anda com a rolagem. Exemplo em `exemplos/vitrine-pecas.html`.

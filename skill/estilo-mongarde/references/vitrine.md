@@ -2,11 +2,13 @@
 
 Para página de divulgação. Inspirado em [deidegraca.com.br](https://deidegraca.com.br), de Matheus Mongarde. O código e os bonecos daqui são próprios: **não copie os personagens, textos, imagens ou arquivos do site dele**. Crie a turma do projeto do usuário.
 
+**Inspire-se, não replique.** Escreva títulos novos, escolha cores e cenário do ramo do usuário (o toldo e o piso xadrez são da padaria de exemplo) e mude a composição quando o produto pedir.
+
 Os exemplos ficam no repositório, fora da pasta da skill: [página completa](https://github.com/xCONEx/estilo-mongarde/blob/main/exemplos/vitrine.html), [peças extras](https://github.com/xCONEx/estilo-mongarde/blob/main/exemplos/vitrine-pecas.html) e [tutorial com página mínima](https://github.com/xCONEx/estilo-mongarde/blob/main/docs/vitrine.md).
 
 ## O que faz parecer
 
-- **Topo chapado em uma cor só**, a do projeto, com texto quase preto do mesmo matiz. Onda embaixo, e o resto da página quase preto (`#08080a`).
+- **Topo chapado em uma cor só**, a do projeto, com texto quase preto do mesmo matiz. Borda de toldo embaixo (`.vt-toldo`), e o resto da página quase preto (`#08080a`).
 - **Título enorme e curto** em Passion One 900, entrelinha 0.88. Duas linhas, com ponto final. Texto corrido em Source Sans 3.
 - **Frase falada e bem-humorada**, sem jargão. Uma ideia por seção.
 - **O produto se prova na página:** a demo funciona de verdade, sem cadastro. Print não substitui.
@@ -58,7 +60,7 @@ const V = MongardeVitrine;
 // cartas: aprovar ou passar, arrastando ou nos botões
 V.cartas(caixa, { titulo, aprovar: 'Aprovar', passar: 'Passar', mascote,
   cartas: [{ de: 'Estoque', sobre: 'Compra da semana', destaque: 'Faltam 12 kg.', texto: 'Acaba na quinta.', sim: 'Pedido feito.', nao: 'Fica para depois.' }],
-  fim: (aprovadas, total) => ({ nome: 'Dia resolvido.', texto: `${aprovadas} de ${total}.` }) });
+  fim: (aprovadas, total) => ({ nome: 'Pilha vazia.', texto: `${aprovadas} de ${total} aprovadas.` }) });
 
 // conversa: respostas prontas, por botão ou palavra-chave (ignora acento e maiúscula)
 V.conversa(caixa, { nome, status: 'online', inicio: ['Oi!'],
@@ -86,7 +88,7 @@ V.rolagem(secao, (p) => {});
 
 O vídeo é opcional: sem ele, anime com `calc(var(--p) * ...)`. Com ele, use MP4 curto e com muitos quadros-chave (`ffmpeg -i entrada.mp4 -an -c:v libx264 -g 8 -movflags +faststart cena.mp4`), senão a rolagem engasga.
 
-Várias cores na mesma página: ponha `--vt-cor` e `--vt-tinta` em cada seção, e `--vt-depois` com a cor da próxima, para a onda emendar.
+Várias cores na mesma página: ponha `--vt-cor` e `--vt-tinta` em cada seção, e `--vt-depois` com a cor da próxima, para a borda emendar.
 
 ## Cuidados
 

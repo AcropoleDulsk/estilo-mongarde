@@ -71,7 +71,7 @@
     });
     async function tenta() {
       if (await o.confere(v.join(''))) { caixa.classList.add('is-aberto'); porta.inert = true; dentro.inert = false; oba(o.mascote); setTimeout(() => dentro.querySelector('a')?.focus({ preventScroll: true }), parado ? 0 : 800); return; }
-      const e = o.erros || ['Não é essa.', 'Também não.', 'Continua fechado.']; fala.textContent = e[Math.min(erro++, e.length - 1)]; repete(rodas, 'is-treme');
+      const e = o.erros || ['Senha errada. Tente outra.', 'Ainda não. Que tal uma dica?']; fala.textContent = e[Math.min(erro++, e.length - 1)]; repete(rodas, 'is-treme');
     }
     porta.append(el('h2', '', o.titulo), rodas, botao('vt-bt', 'Abrir', tenta), fala); if (o.dicas?.length) porta.append(botao('vt-chip', 'Quero uma dica', () => (fala.textContent = o.dicas[dica++ % o.dicas.length])));
     dentro.append(el('h2', '', o.premio.nome), el('p', '', o.premio.texto)); if (o.premio.link) { const a = el('a', 'vt-bt', o.premio.acao || 'Pegar'); a.href = o.premio.link; dentro.append(a); } dentro.inert = true;

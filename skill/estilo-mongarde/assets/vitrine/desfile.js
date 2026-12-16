@@ -47,8 +47,7 @@
   const CHAO_F = `
     uniform vec3 uA, uB; varying vec3 vM;
     void main() {
-      float v = (vM.z + sin(vM.x * 1.37) * .22) / 1.1, f = fract(v), s = fwidth(v) * 1.5;
-      float faixa = smoothstep(.25 - s, .25 + s, f) * (1. - smoothstep(.75 - s, .75 + s, f));
+      float s = sin(vM.x * 3.6) * sin(vM.z * 3.6), w = fwidth(s) * 1.2, faixa = smoothstep(-w, w, s);
       float foco = exp(-vM.x * vM.x / 30. - vM.z * vM.z / 10.);
       float some = smoothstep(-5., -1., vM.z) * smoothstep(3., 1.2, vM.z);
       gl_FragColor = vec4(mix(uA, uB, faixa) * (.15 + foco), some);
